@@ -3,8 +3,8 @@ This is my personal initiative to share my coding skills with my Ugandan friends
 Welcome aboard, everyone!
 ## Goals
 The goals of this project are simple:
-1. steadily introduce you to what coding is through an introduction to web development
-1. Enable you to contribute to a larger project through the opensource Odin Project web development course that we will be using
+1. steadily introduce you to web development
+1. Work on some cool projects
 1. Spark off interest to learn more and share with other Ugandans
 
 ## Expectations

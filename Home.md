@@ -23,10 +23,11 @@ Together, we will enjoy the ride, steady, and coding!
 ## Resources
 I understand that not everyone is able to access the internet all the time and that is my motivation to have less of the synchronous meetings.
 Our primary resource for this class is the [Odin Project](https://www.theodinproject.com/home). Although it is not required, I highly recommend setting up an account with The Odin project to keep track of your progress.
+In addition to being available to everyone, the Odin Project can be accessed through your phone so that we do not worry about the expenses of using mobile data to connect to the resources.
 In addition to the weekly meetings, I will be available for extra support by email, Slack, or another communication channel.
 
 ## Plan
-During this program, we will concentrate on some of the web development sections on [Odin Project](https://www.theodinproject.com/home), although to is recommended to look through the other sections too
+During this program, we will concentrate on some of the web development sections on [Odin Project](https://www.theodinproject.com/home)I recommend that you look through the other sections too
 
 
 

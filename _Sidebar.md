@@ -1,1 +1,1 @@
-[Home](https://github.com/ConceptaNjolima/steadyCoding/wiki)**>>**
+[Home](https://github.com/ConceptaNjolima/steadyCoding/wiki)
